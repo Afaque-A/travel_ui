@@ -68,7 +68,7 @@ class OnbordingScreen extends StatelessWidget {
                   ),
                 ),
 
-                // Arrow at right
+              
                 Align(
                   alignment: Alignment.centerRight,
                   child: ElevatedButton(
